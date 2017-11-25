@@ -1,5 +1,3 @@
-# CaseX API Documentation
-
 ## Authentication
 The CaseX API uses token based authentication.
 
