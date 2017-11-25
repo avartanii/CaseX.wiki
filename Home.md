@@ -12,4 +12,4 @@ Welcome to the CaseX wiki!
 
 ### API
 
-[Authentication]()
+[Documentation](https://github.com/avartanii/CaseX/wiki/CaseX-API-Documentation)
